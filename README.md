@@ -45,6 +45,14 @@ A personal end-to-end automation framework built around the Page Object
 Model, pytest fixtures, and parameterized test data, with API testing
 utilities, configurable environment handling, and structured logging.
 
+**[Playwright Accessibility Toolkit](https://github.com/fastasf48-hash/playwright-accessibility-toolkit)**
+Automated WCAG accessibility scanning for Playwright, built directly on a
+vendored axe-core engine rather than a third-party wrapper. Groups
+violations by severity, gates CI on a configurable threshold, and ships
+with real fixture-page tests proving both violation detection and a
+clean pass on accessible markup — relevant to compliance-driven QA work
+like the PIAM systems I test at Alert Enterprise.
+
 ## Experience
 
 **Software Engineer II**, Alert Enterprise — Jul 2024–Present
