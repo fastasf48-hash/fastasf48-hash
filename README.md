@@ -31,6 +31,17 @@ and CI/CD integration (Jenkins, GitHub Actions).
 
 ## Featured projects
 
+**[RAG-Powered Test Case & Edge-Case Generator](https://github.com/fastasf48-hash/RAG-Powered-Test-Case-Edge-Case-Generator)**
+Turns an OpenAPI spec, Jira tickets and an existing Pytest/Playwright
+codebase into ready-to-run tests written in that repo's own style. Code is
+chunked by function and class into a Chroma vector index and retrieved per
+endpoint; boundary and negative payloads (max length + 1, minimum − 1,
+missing fields, injection strings) are computed from the schema rather
+than guessed by the LLM; Claude returns Pydantic-validated output with
+each test traced to its Jira ticket. Ships as a CLI, a local web UI and a
+GitHub Action that generates tests for endpoints changed in a PR. On the
+demo API it caught all 3 planted bugs with no false alarms.
+
 **[AI Test Failure Analyzer for Playwright](https://github.com/fastasf48-hash/AI-Test-Failure-Analyzer-For-Playwright)**
 A Playwright + pytest tool that automatically captures screenshots, video,
 traces, console/network logs, and stack traces on every test failure, with
