@@ -19,6 +19,8 @@ for enterprise Physical Identity & Access Management (PIAM) workflows.
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
@@ -27,9 +29,21 @@ for enterprise Physical Identity & Access Management (PIAM) workflows.
 Test automation framework design, Page Object Model architecture, pytest
 fixtures/markers/parameterization, REST API testing (`APIRequestContext`,
 `Requests`, `jsonschema`, `Faker`), database validation with SQLAlchemy,
-and CI/CD integration (Jenkins, GitHub Actions).
+CI/CD integration (Jenkins, GitHub Actions), and AI quality engineering:
+evaluating LLM and RAG apps with LLM-as-a-judge, DeepEval and drift tracking.
 
 ## Featured projects
+
+**[LLM & RAG Evaluation ("AI-as-a-Judge") Framework](https://github.com/fastasf48-hash/llm-rag-eval-framework)**
+A Pytest harness that tests a RAG customer-support bot for hallucinations,
+context and answer relevance, prompt injection (8 direct and 2 indirect
+attacks via poisoned documents) and latency regressions. Deterministic
+assertions run alongside a rubric-based Claude judge exposed as DeepEval
+metrics; every run is stored with SQLAlchemy so score, p95-latency and
+cost drift are flagged against a rolling baseline. Adds token/cost
+tracking, case-level run diffs, a human review queue that measures judge
+agreement, and a Streamlit dashboard. Runs fully offline with no API key,
+and gates GitHub Actions CI with a sticky PR report.
 
 **[RAG-Powered Test Case & Edge-Case Generator](https://github.com/fastasf48-hash/RAG-Powered-Test-Case-Edge-Case-Generator)**
 Turns an OpenAPI spec, Jira tickets and an existing Pytest/Playwright
